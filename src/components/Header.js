@@ -30,7 +30,7 @@ function Header() {
     <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="logo-left">
         <Link to="/">
-          <img src="/images/logo.png" alt="CloudMosaic Logo" className="logo" />
+          <img src={process.env.PUBLIC_URL + "/images/logo.png"} alt="CloudMosaic Logo" className="logo" />
         </Link>
       </div>
 
@@ -52,11 +52,11 @@ function Header() {
             <i className="fas fa-moon toggle-moon"></i>
           </div>
           <span className="toggle-text">{isDark ? 'Light' : 'Dark'}</span>
-        </button>
+          </button>
       </nav>
 
       <div className="logo-right">
-        <img src="/images/wmb-logo.png" alt="WMB Logo" className="logo" />
+        <img src={process.env.PUBLIC_URL + "/images/wmb-logo.png"} alt="WMB Logo" className="logo" />
       </div>
     </header>
   );

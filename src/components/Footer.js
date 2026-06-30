@@ -8,7 +8,7 @@ function Footer() {
       <div className="footer-content">
         <div className="footer-section">
           <Link to="/">
-            <img src="/images/logo.png" alt="CloudMosaic" className="footer-logo" />
+            <img src={process.env.PUBLIC_URL + "/images/logo.png"} alt="CloudMosaic" className="footer-logo" />
           </Link>
           <p>Transforming businesses through cloud innovation and human expertise.</p>
           <div className="social-links">

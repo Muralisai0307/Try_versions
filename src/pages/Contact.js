@@ -50,8 +50,8 @@ function Contact() {
                   <i className="fas fa-envelope"></i>
                   <div>
                     <h4>Email Us</h4>
-                    <p>hr@cloudmosaic.com</p>
-                    <p>support@cloudmosaic.com</p>
+                    <p>hr@cloudmosaic.ai</p>
+                    <p>support@cloudmosaic.ai</p>
                   </div>
                 </div>
               </div>

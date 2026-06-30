@@ -114,7 +114,7 @@ function ContactHub() {
       return "💰 Our pricing is customized based on your specific needs. Would you like to schedule a free consultation to discuss your requirements and get a detailed quote?";
     } 
     else if (lowerMessage.includes('demo') || lowerMessage.includes('schedule') || lowerMessage.includes('book')) {
-      return "📅 You can schedule a demo by clicking the 'Schedule Demo' option in our contact menu! Or you can email us at sales@cloudmosaic.com with your preferred time.";
+      return "📅 You can schedule a demo by clicking the 'Schedule Demo' option in our contact menu! Or you can email us at sales@cloudmosaic.ai with your preferred time.";
     } 
     else if (lowerMessage.includes('cloud') || lowerMessage.includes('migration') || lowerMessage.includes('aws') || lowerMessage.includes('azure')) {
       return "☁️ We specialize in cloud migration! Our certified architects have successfully migrated 200+ clients to AWS, Azure, and GCP with 40% average cost savings. What specific cloud service are you interested in?";
@@ -132,7 +132,7 @@ function ContactHub() {
       return "👋 Hello! Thanks for reaching out to CloudMosaic. How can I assist you today? You can ask about our services, pricing, or schedule a demo with our team!";
     } 
     else if (lowerMessage.includes('contact') || lowerMessage.includes('call') || lowerMessage.includes('phone')) {
-      return "📞 You can reach us at +1 (720) 221-7062. Our support team is available 24/7. Or you can email us at support@cloudmosaic.com";
+      return "📞 You can reach us at +1 (720) 221-7062. Our support team is available 24/7. Or you can email us at support@cloudmosaic.ai";
     } 
     else if (lowerMessage.includes('thank')) {
       return "🙏 You're welcome! Is there anything else I can help you with today?";
@@ -141,7 +141,7 @@ function ContactHub() {
       return "👋 Thank you for chatting with us! Feel free to reach out anytime. Have a great day!";
     } 
     else {
-      return "✅ Thank you for your message! Our team will get back to you within 24 hours. For immediate assistance, please call us at +1 (720) 221-7062 or email support@cloudmosaic.com";
+      return "✅ Thank you for your message! Our team will get back to you within 24 hours. For immediate assistance, please call us at +1 (720) 221-7062 or email support@cloudmosaic.ai";
     }
   };
 
@@ -214,11 +214,11 @@ function ContactHub() {
               <span className="hub-value">+1 (720) 221-7062</span>
             </div>
           </a>
-          <a href="mailto:sales@cloudmosaic.com" className="hub-item">
+          <a href="mailto:sales@cloudmosaic.ai" className="hub-item">
             <i className="fas fa-envelope"></i>
             <div className="hub-item-content">
               <span className="hub-label">Email</span>
-              <span className="hub-value">sales@cloudmosaic.com</span>
+              <span className="hub-value">sales@cloudmosaic.ai</span>
             </div>
           </a>
           <a href="https://wa.me/17202217062" className="hub-item" target="_blank" rel="noopener noreferrer">
