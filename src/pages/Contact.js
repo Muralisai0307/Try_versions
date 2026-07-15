@@ -109,12 +109,12 @@ function Contact() {
         </div>
       </section>
 
-      {/* CONTACT SUPPORT CTA SECTION */}
-      <section className="contact-support-section" style={{ paddingBottom: '80px' }}>
+      {/* MAP SECTION (placeholder) */}
+      <section className="map-section" style={{ paddingBottom: '80px' }}>
         <div className="container">
-          <div className="contact-support-card"
+          <div className="map-placeholder"
             style={{
-              padding: '3.5rem 2rem',
+              height: '400px',
               background: 'var(--glass-bg)',
               borderRadius: '20px',
               display: 'flex',
@@ -126,15 +126,11 @@ function Contact() {
             }}
           >
             <div style={{ textAlign: 'center' }}>
-              <i className="fas fa-headset"
+              <i className="fas fa-map-marked-alt"
                 style={{ fontSize: '3rem', color: 'var(--accent-color)', marginBottom: '1rem' }}></i>
-              <h3>Direct Customer Support</h3>
-              <p style={{ color: 'var(--text-secondary)', margin: '0.5rem 0', maxWidth: '600px', lineHeight: '1.6' }}>
-                Have inquiries about our enterprise solutions? Reach out directly to our dedicated support representatives.
-              </p>
-              <p style={{ color: 'var(--text-secondary)', fontSize: '1.2rem', fontWeight: '600', marginTop: '1rem' }}>
-                <i className="fas fa-phone-alt" style={{ color: 'var(--accent-color)', marginRight: '8px' }}></i> +1 (720) 221-7062
-              </p>
+              <h3>Visit Our Headquarters</h3>
+              <p style={{ color: 'var(--text-secondary)', margin: '0.5rem 0' }}>123 Innovation Drive, Silicon Valley, CA 94025</p>
+              <p style={{ color: 'var(--text-secondary)' }}><i className="fas fa-phone"></i> +1 (720) 221-7062</p>
             </div>
           </div>
         </div>

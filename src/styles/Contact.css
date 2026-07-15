@@ -155,7 +155,7 @@
     background: var(--accent-gradient);
     color: white;
     border: none;
-    border-radius: 50px;
+    border-radius: 10px;
     font-size: 1.1rem;
     cursor: pointer;
     display: flex;
