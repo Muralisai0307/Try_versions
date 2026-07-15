@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
@@ -18,6 +19,10 @@ function ErpComparison() {
 
   return (
     <>
+      <Helmet>
+        <title>Force ERP vs Traditional ERPs | CloudMosaic</title>
+        <meta name="description" content="Compare deployment speeds, UI user experiences, and licensing TCO between Force ERP and legacy systems like SAP or Oracle." />
+      </Helmet>
       <Header />
 
       {/* HERO SECTION */}

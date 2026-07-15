@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useNavigate } from 'react-router-dom';
@@ -76,6 +77,10 @@ function Careers() {
 
   return (
     <>
+      <Helmet>
+        <title>Careers - CloudMosaic</title>
+        <meta name="description" content="Search active positions and explore careers in cloud engineering, full-stack development, and executive HR consulting." />
+      </Helmet>
       <Header />
       
       <section className="page-header">

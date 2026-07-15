@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -81,6 +82,10 @@ function Testimonials() {
 
   return (
     <>
+      <Helmet>
+        <title>Client Testimonials - CloudMosaic</title>
+        <meta name="description" content="Read feedback and reviews from clients who upgraded their cloud and enterprise setups with CloudMosaic." />
+      </Helmet>
       <Header />
       
       <section className="page-header">

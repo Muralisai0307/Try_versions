@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import Header from '../components/Header';
@@ -23,6 +24,10 @@ function Contact() {
 
   return (
     <>
+      <Helmet>
+        <title>Contact Us - CloudMosaic</title>
+        <meta name="description" content="Reach out to our cloud support team or schedule a consultation with an integration specialist." />
+      </Helmet>
       <Header />
       
       <section className="page-header">
@@ -104,12 +109,12 @@ function Contact() {
         </div>
       </section>
 
-      {/* MAP SECTION (placeholder) */}
-      <section className="map-section" style={{ paddingBottom: '80px' }}>
+      {/* CONTACT SUPPORT CTA SECTION */}
+      <section className="contact-support-section" style={{ paddingBottom: '80px' }}>
         <div className="container">
-          <div className="map-placeholder"
+          <div className="contact-support-card"
             style={{
-              height: '400px',
+              padding: '3.5rem 2rem',
               background: 'var(--glass-bg)',
               borderRadius: '20px',
               display: 'flex',
@@ -121,11 +126,15 @@ function Contact() {
             }}
           >
             <div style={{ textAlign: 'center' }}>
-              <i className="fas fa-map-marked-alt"
+              <i className="fas fa-headset"
                 style={{ fontSize: '3rem', color: 'var(--accent-color)', marginBottom: '1rem' }}></i>
-              <h3>Visit Our Headquarters</h3>
-              <p style={{ color: 'var(--text-secondary)', margin: '0.5rem 0' }}>123 Innovation Drive, Silicon Valley, CA 94025</p>
-              <p style={{ color: 'var(--text-secondary)' }}><i className="fas fa-phone"></i> +1 (720) 221-7062</p>
+              <h3>Direct Customer Support</h3>
+              <p style={{ color: 'var(--text-secondary)', margin: '0.5rem 0', maxWidth: '600px', lineHeight: '1.6' }}>
+                Have inquiries about our enterprise solutions? Reach out directly to our dedicated support representatives.
+              </p>
+              <p style={{ color: 'var(--text-secondary)', fontSize: '1.2rem', fontWeight: '600', marginTop: '1rem' }}>
+                <i className="fas fa-phone-alt" style={{ color: 'var(--accent-color)', marginRight: '8px' }}></i> +1 (720) 221-7062
+              </p>
             </div>
           </div>
         </div>

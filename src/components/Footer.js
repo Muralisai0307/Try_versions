@@ -11,6 +11,9 @@ function Footer() {
             <img src={process.env.PUBLIC_URL + "/images/logo.png"} alt="CloudMosaic" className="footer-logo" />
           </Link>
           <p>Transforming businesses through cloud innovation and human expertise.</p>
+          <p style={{ marginTop: '1rem', display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.95rem' }}>
+            <i className="fas fa-phone-alt" style={{ color: 'var(--accent-color)' }}></i> +1 (720) 221-7062
+          </p>
           <div className="social-links">
             <a href="#"><i className="fab fa-linkedin-in"></i></a>
             <a href="#"><i className="fab fa-twitter"></i></a>

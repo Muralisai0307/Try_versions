@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
@@ -38,6 +39,10 @@ function Products() {
 
   return (
     <>
+      <Helmet>
+        <title>Our Products - CloudMosaic</title>
+        <meta name="description" content="Discover CloudMosaic's proprietary products built to drive speed and compliance, featuring the Force ERP suite." />
+      </Helmet>
       <Header />
       
       <section className="page-header">

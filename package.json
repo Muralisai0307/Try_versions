@@ -1,5 +1,5 @@
 {
-  "homepage": "https://muralisai0307.github.io/cloudmosaic-react",
+  "homepage": "https://Muralisai0307.github.io/Try_versions",
   "name": "cloudmosaic",
   "version": "0.1.0",
   "private": true,
@@ -13,6 +13,7 @@
     "aos": "^2.3.4",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
+    "react-helmet-async": "^2.0.5",
     "react-particles": "^2.12.2",
     "react-router-dom": "^7.18.0",
     "react-scripts": "5.0.1",

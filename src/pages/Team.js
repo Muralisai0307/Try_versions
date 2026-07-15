@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import Header from '../components/Header';
@@ -62,6 +63,10 @@ function Team() {
 
   return (
     <>
+      <Helmet>
+        <title>Our Team - CloudMosaic</title>
+        <meta name="description" content="Meet our leadership and staff of certified cloud solutions architects, developers, and consultants." />
+      </Helmet>
       <Header />
       
       <section className="page-header">
